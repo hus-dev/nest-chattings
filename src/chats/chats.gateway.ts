@@ -32,6 +32,7 @@ export class ChatsGateway
 
   handleConnection(@ConnectedSocket() socket: Socket) {
     this.logger.log(`connected : ${socket.id} ${socket.nsp.name}`);
+    this.logger.log('new github commit name');
   }
 
   async handleDisconnect(@ConnectedSocket() socket: Socket) {
